@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terra & Leaf</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <!-- NAVBAR -->
+    <header>
+        <!-- LOGO -->
+        <div class="wrap nav-row">
+            <a href="#top" class="logo" aria-label="Terra & Leaf home">
+                <span class="logo-mark" aria-hidden="true"></span>
+                Terra &amp; Leaf
+            </a>
+
+            <!-- NAVBAR btn -->
+            <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-controls="primary-nav">
+            <label for="nav-toggle" class="menu-toggle">
+                <span class="sr-only">Toggle navigation menu</span>
+                <span class="hamburger-icon" aria-hidden="true"></span>
+            </label>
+
+            <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+                <ul>
+                    <li><a href="#products">Shop</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#newsletter">Newsletter</a></li>
+                    <li><a href="#footer">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="btn-ghost-small" type="button" aria-label="Shopping cart, 0 items">Cart</button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- HERO -->
+        <section class="hero" id="top">
+            <div class="wrap hero-grid">
+                <div>
+                    <h1>Plants that make<br>themselves <em>at home.</em></h1>
+                    <p class="lead">Hand-picked houseplants, potted and ready to thrive each one shipped with a care
+                        card so you always know how much light and water it actually wants.</p>
+
+                    <div class="hero-btn">
+                        <a href="#products" class="btn-primary">Shop indoor plants</a>
+                        <a href="#care" class="btn-outline">Find your light level</a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div><strong>600+</strong><span>Plants potted this year</span></div>
+                        <div><strong>99%</strong><span>Arrive thriving</span></div>
+                        <div><strong>5 years</strong><span>In the greenhouse</span></div>
+                    </div>
+                </div>
+
+                <div class="main-img" aria-hidden="true">
+                    <div class="frond-cluster">
+                        <span class="leaf leaf-a"></span>
+                        <span class="leaf leaf-b"></span>
+                        <span class="leaf leaf-c"></span>
+                        <span class="leaf leaf-d"></span>
+                        <span class="pot"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="root-divider" aria-hidden="true"></div>
+
+        <!-- PRODUCTS -->
+        <section id="products" class="on-kraft" aria-labelledby="products-heading">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2 id="products-heading">Four leaves, four different lives</h2>
+                    <p id="care">Every plant card shows its own light and water needs. read it before you pick a spot,
+                        not after.</p>
+                </div>
+
+                <div class="product-grid">
+
+                    <article class="leaf-card leaf-card-1">
+                        <div class="leaf-media" aria-hidden="true">
+                            <svg viewBox="0 0 100 100" width="56%">
+                                <path d="M50 10 C20 25 15 55 35 80 C42 90 58 90 65 80 C85 55 80 25 50 10 Z"
+                                    fill="#3E5B41" />
+                                <path d="M50 14 L50 82" stroke="#274228" stroke-width="2" fill="none" />
+                                <path d="M50 30 L38 42 M50 42 L62 54 M50 54 L38 66" stroke="#274228" stroke-width="1.5"
+                                    fill="none" />
+                            </svg>
+                        </div>
+
+                        <div class="leaf-body">
+                            <h3>Monstera Deliciosa</h3>
+                            <p>Bold, split leaves that fill an empty corner fast. A statement plant that keeps growing
+                                new character with age.</p>
+                            <div class="care-meters">
+                                <div class="care-row">
+                                    <span class="care-label">Light</span>
+                                    <span class="care-dots" role="img"
+                                        aria-label="Light need: 4 out of 5, bright indirect">
+                                        <i class="dot filled"></i><i class="dot filled"></i><i class="dot filled"></i><i
+                                            class="dot filled"></i><i class="dot"></i>
+                                    </span>
+                                </div>
+
+                                <div class="care-row">
+                                    <span class="care-label">Water</span>
+                                    <span class="care-dots" role="img" aria-label="Water need: 3 out of 5, weekly">
+                                        <i class="dot filled"></i><i class="dot filled"></i><i class="dot filled"></i><i
+                                            class="dot"></i><i class="dot"></i>
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="leaf-foot">
+                                <span class="price">150 SR</span>
+                                <button class="add-btn" type="button" aria-label="Add Monstera Deliciosa to cart">Add to
+                                    cart</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="leaf-card leaf-card-2">
+                        <div class="leaf-media" aria-hidden="true">
+                            <svg viewBox="0 0 100 100" width="52%">
+                                <path d="M50 6 C38 30 38 70 50 94 C62 70 62 30 50 6 Z" fill="#4B6B4F" />
+                                <path d="M50 10 L50 90" stroke="#2C4630" stroke-width="2" fill="none" />
+                            </svg>
+                        </div>
+
+                        <div class="leaf-body">
+                            <h3>Snake Plant</h3>
+                            <p>Stiff, upright leaves that ask for almost nothing. Forgives forgotten watering weeks
+                                better than any plant we sell.</p>
+                            <div class="care-meters">
+                                <div class="care-row">
+                                    <span class="care-label">Light</span>
+                                    <span class="care-dots" role="img"
+                                        aria-label="Light need: 2 out of 5, low light tolerant">
+                                        <i class="dot filled"></i><i class="dot filled"></i><i class="dot"></i><i
+                                            class="dot"></i><i class="dot"></i>
+                                    </span>
+                                </div>
+
+                                <div class="care-row">
+                                    <span class="care-label">Water</span>
+                                    <span class="care-dots" role="img" aria-label="Water need: 1 out of 5, rarely">
+                                        <i class="dot filled"></i><i class="dot"></i><i class="dot"></i><i
+                                            class="dot"></i><i class="dot"></i>
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="leaf-foot">
+                                <span class="price">120 SR</span>
+                                <button class="add-btn" type="button" aria-label="Add Snake Plant to cart">Add to
+                                    cart</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="leaf-card leaf-card-3">
+                        <div class="leaf-media" aria-hidden="true">
+                            <svg viewBox="0 0 100 100" width="58%">
+                                <path d="M50 12 C25 20 18 45 30 65 C38 78 62 78 70 65 C82 45 75 20 50 12 Z"
+                                    fill="#5C7E52" />
+                                <path d="M50 16 C42 34 42 58 50 76 C58 58 58 34 50 16 Z" fill="#DED0B4"
+                                    opacity="0.55" />
+                            </svg>
+                        </div>
+
+                        <div class="leaf-body">
+                            <h3>Pothos Marble Queen</h3>
+                            <p>Trailing vines splashed cream and green. Easy to train up a pole or let cascade off a
+                                high shelf.</p>
+                            <div class="care-meters">
+                                <div class="care-row">
+                                    <span class="care-label">Light</span>
+                                    <span class="care-dots" role="img"
+                                        aria-label="Light need: 3 out of 5, medium light">
+                                        <i class="dot filled"></i><i class="dot filled"></i><i class="dot filled"></i><i
+                                            class="dot"></i><i class="dot"></i>
+                                    </span>
+                                </div>
+
+                                <div class="care-row">
+                                    <span class="care-label">Water</span>
+                                    <span class="care-dots" role="img"
+                                        aria-label="Water need: 2 out of 5, every other week">
+                                        <i class="dot filled"></i><i class="dot filled"></i><i class="dot"></i><i
+                                            class="dot"></i><i class="dot"></i>
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="leaf-foot">
+                                <span class="price">100 SR</span>
+                                <button class="add-btn" type="button" aria-label="Add Pothos Marble Queen to cart">Add
+                                    to cart</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="leaf-card leaf-card-4">
+                        <div class="leaf-media" aria-hidden="true">
+                            <svg viewBox="0 0 100 100" width="60%">
+                                <path d="M50 8 C30 18 22 42 32 62 C40 78 60 78 68 62 C78 42 70 18 50 8 Z"
+                                    fill="#33502F" />
+                                <path d="M50 14 L50 72" stroke="#1F3327" stroke-width="2" fill="none" />
+                                <path d="M50 26 L34 38 M50 42 L66 54 M50 58 L36 68" stroke="#1F3327" stroke-width="1.3"
+                                    fill="none" />
+                            </svg>
+                        </div>
+
+                        <div class="leaf-body">
+                            <h3>Fiddle Leaf Fig</h3>
+                            <p>Large, violin-shaped leaves and real height. Wants a consistent bright spot and doesn't
+                                love being moved around.</p>
+
+                            <div class="care-meters">
+                                <div class="care-row">
+                                    <span class="care-label">Light</span>
+                                    <span class="care-dots" role="img"
+                                        aria-label="Light need: 5 out of 5, bright direct">
+                                        <i class="dot filled"></i><i class="dot filled"></i><i class="dot filled"></i><i
+                                            class="dot filled"></i><i class="dot filled"></i>
+                                    </span>
+                                </div>
+
+                                <div class="care-row">
+                                    <span class="care-label">Water</span>
+                                    <span class="care-dots" role="img" aria-label="Water need: 3 out of 5, weekly">
+                                        <i class="dot filled"></i><i class="dot filled"></i><i class="dot filled"></i><i
+                                            class="dot"></i><i class="dot"></i>
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="leaf-foot">
+                                <span class="price">180 SR</span>
+                                <button class="add-btn" type="button" aria-label="Add Fiddle Leaf Fig to cart">Add to
+                                    cart</button>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <div class="root-divider on-ink" aria-hidden="true"></div>
+
+        <!-- REVIEWS -->
+        <section id="reviews" aria-labelledby="reviews-heading">
+            <div class="wrap">
+                <div class="section-head">
+                    <p class="eyebrow">From plant parents</p>
+                    <h2 id="reviews-heading">What's growing in their homes</h2>
+                </div>
+
+                <div class="reviews-grid">
+
+                    <article class="t-card">
+                        <div class="t-stars" aria-label="Rated 5 out of 5 stars">★★★★★</div>
+                        <p class="t-quote">The care card told me exactly where to put my Fiddle Leaf. First one I
+                            haven't killed within a month.</p>
+                        <div class="t-person">
+                            <div class="t-avatar" aria-hidden="true"></div>
+                            <div>
+                                <div class="t-name">Lama Fahad</div>
+                                <div class="t-role">Plant parent, Jeddah</div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="t-card">
+                        <div class="t-stars" aria-label="Rated 5 out of 5 stars">★★★★★</div>
+                        <p class="t-quote">Snake plant showed up in perfect shape and hasn't asked for anything since.
+                            Exactly as advertised.</p>
+                        <div class="t-person">
+                            <div class="t-avatar" aria-hidden="true"></div>
+                            <div>
+                                <div class="t-name">Aisha Ahmed</div>
+                                <div class="t-role">First-time buyer</div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="t-card">
+                        <div class="t-stars" aria-label="Rated 4.5 out of 5 stars">★★★★☆</div>
+                        <p class="t-quote">Pothos arrived a little dry from shipping but bounced back within days. Great
+                            packaging otherwise.</p>
+                        <div class="t-person">
+                            <div class="t-avatar" aria-hidden="true"></div>
+                            <div>
+                                <div class="t-name">Amira Saleh</div>
+                                <div class="t-role">Collector, 40+ plants</div>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- NEWSLETTER -->
+        <section class="newsletter" id="newsletter" aria-labelledby="newsletter-heading">
+            <div class="wrap">
+                <div class="newsletter-box">
+                    <div>
+                        <h2 id="newsletter-heading">Care tips and new arrivals</h2>
+                        <p>One email a week: new plant drops, seasonal care reminders, and repotting tips. No
+                            overwatered inboxes.</p>
+                    </div>
+
+                    <form class="subscribe" action="#" method="get">
+                        <div class="field-row">
+                            <div class="field-wrap">
+                                <label for="newsletter-email">Email address</label>
+                                <input type="email" id="newsletter-email" name="email" placeholder="you@gmail.com"
+                                    autocomplete="email" required aria-describedby="newsletter-note">
+                            </div>
+                        </div>
+                        <button type="submit" class="btn-primary">Subscribe</button>
+                        <p id="newsletter-note" class="form-note">We'll never share your email. Unsubscribe anytime.</p>
+                    </form>
+
+                </div>
+            </div>
+        </section>
+
+        <div class="root-divider" aria-hidden="true"></div>
+
+    </main>
+
+    <footer id="footer">
+        <div class="wrap">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="#top" class="logo" aria-label="Terra & Leaf home">
+                        <span class="logo-mark" aria-hidden="true"></span>
+                        Terra &amp; Leaf
+                    </a>
+                    <p>A small greenhouse potting and shipping houseplants since 2026</p>
+
+                    <div class="social-row">
+                        <a href="#" aria-label="Terra & Leaf on Instagram">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2c2.7 0 3 .01 4.1.06 1.1.05 1.8.22 2.4.47.6.25 1.1.6 1.6 1.1.5.5.85 1 1.1 1.6.25.6.42 1.3.47 2.4.05 1.1.06 1.4.06 4.1s-.01 3-.06 4.1c-.05 1.1-.22 1.8-.47 2.4a4.4 4.4 0 0 1-1.1 1.6 4.4 4.4 0 0 1-1.6 1.1c-.6.25-1.3.42-2.4.47-1.1.05-1.4.06-4.1.06s-3-.01-4.1-.06c-1.1-.05-1.8-.22-2.4-.47a4.4 4.4 0 0 1-1.6-1.1 4.4 4.4 0 0 1-1.1-1.6c-.25-.6-.42-1.3-.47-2.4C2.01 15 2 14.7 2 12s.01-3 .06-4.1c.05-1.1.22-1.8.47-2.4.25-.6.6-1.1 1.1-1.6.5-.5 1-.85 1.6-1.1.6-.25 1.3-.42 2.4-.47C9 2.01 9.3 2 12 2zm0 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.2-8.4a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0z" />
+                            </svg>
+                        </a>
+
+                    </div>
+                </div>
+
+                <nav aria-label="Shop">
+                    <h3>Shop</h3>
+                    <ul>
+                        <li><a href="#products">Indoor plants</a></li>
+                        <li><a href="#products">Planters &amp; pots</a></li>
+                        <li><a href="#products">Plant food</a></li>
+                        <li><a href="#products">Gift sets</a></li>
+                    </ul>
+                </nav>
+
+                <nav aria-label="Company">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#care">Care guides</a></li>
+
+                    </ul>
+                </nav>
+
+                <div>
+                    <h3>Contact</h3>
+                    <address>
+                        <a href="mailto:hello@terraandleaf.example">terraandleaf@gmail.com</a><br>
+                        <a href="tel:+441179460101">+966590563474</a>
+                    </address>
+                </div>
+            </div>
+
+
+        </div>
+    </footer>
+
+</body>
+
+</html>
